@@ -1,0 +1,1 @@
+Consulta el [Dictamen Técnico Ejecutivo](/Dictamen%20Técnico%20Ejecutivo.md).
